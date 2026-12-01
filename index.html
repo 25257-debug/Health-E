@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eat Healthy | Recipes & Meal Prep</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1 id="site-title" contenteditable="true" oninput="syncSiteName()">Eat Healthy</h1>
+        <p>Simple, balanced meals for everyday energy</p>
+    </div>
+
+    <div class="nav">
+        <a href="index.html">Recipes</a>
+        <a href="nutrition.html">Understanding Calories</a>
+        <a href="planner.html">Weekly Meal Planner</a>
+        <a href="wellness.html">Hydration &amp; Teen Wellness</a>
+    </div>
+
+    <div class="container">
+        <h2>Daily Recipes</h2>
+        <p>Explore our collection of 12 quick breakfasts, lunches, and dinners, complete with full nutritional breakdowns. Filter by meal type below:</p>
+
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterRecipes('all', this)">All Recipes (12)</button>
+            <button class="filter-btn" onclick="filterRecipes('breakfast', this)">Breakfasts (5)</button>
+            <button class="filter-btn" onclick="filterRecipes('lunch', this)">Lunches (4)</button>
+            <button class="filter-btn" onclick="filterRecipes('dinner', this)">Dinners (3)</button>
+        </div>
+
+        <!-- ==================== BREAKFASTS ==================== -->
+        <div class="recipe-section" data-category="breakfast">
+            <h2 class="category-title cat-breakfast">Breakfasts</h2>
+
+            <!-- RECIPE 1 -->
+            <div class="recipe-card card-breakfast">
+                <span class="badge-breakfast">Breakfast</span>
+                <h3>1. Berry &amp; Banana Protein Smoothie</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 5 mins | <strong>Servings:</strong> 1</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>1 cup frozen mixed berries</li>
+                    <li>1 ripe banana</li>
+                    <li>1 cup milk (or soy/almond milk)</li>
+                    <li>1/2 cup plain Greek yoghurt</li>
+                    <li>1 tbsp chia seeds</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Add all ingredients into a blender.</li>
+                    <li>Blend on high for 45–60 seconds until smooth and creamy.</li>
+                    <li>Pour into a glass and serve immediately.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>340 kcal</td><td>18g</td><td>52g</td><td>6g</td></tr>
+                </table>
+            </div>
+
+            <!-- RECIPE 2 -->
+            <div class="recipe-card card-breakfast">
+                <span class="badge-breakfast">Breakfast</span>
+                <h3>2. Avocado &amp; Egg on Wholegrain Toast</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 10 mins | <strong>Servings:</strong> 1</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>2 slices wholegrain bread</li>
+                    <li>1/2 ripe avocado</li>
+                    <li>2 large eggs</li>
+                    <li>1 tsp olive oil or butter</li>
+                    <li>Pinch of salt, pepper, and chilli flakes</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Toast the wholegrain bread until golden.</li>
+                    <li>Mash the avocado in a small bowl with a pinch of salt and pepper, then spread onto the toast.</li>
+                    <li>Fry or scramble the eggs in a non-stick pan for 3–4 minutes and place on top of the avocado toast.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>420 kcal</td><td>19g</td><td>34g</td><td>23g</td></tr>
+                </table>
+            </div>
+
+            <!-- RECIPE 3 -->
+            <div class="recipe-card card-breakfast">
+                <span class="badge-breakfast">Breakfast</span>
+                <h3>3. Peanut Butter &amp; Banana Overnight Oats</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 5 mins (plus overnight chill) | <strong>Servings:</strong> 1</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>1/2 cup rolled oats</li>
+                    <li>1/2 cup milk (or almond milk)</li>
+                    <li>1 tbsp smooth peanut butter</li>
+                    <li>1/2 sliced banana</li>
+                    <li>1 tsp honey</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Mix the oats, milk, peanut butter, and honey together in a jar or bowl.</li>
+                    <li>Cover and leave in the fridge overnight (or for at least 4 hours).</li>
+                    <li>Top with the sliced banana in the morning and eat cold.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>390 kcal</td><td>14g</td><td>52g</td><td>14g</td></tr>
+                </table>
+            </div>
+
+            <!-- RECIPE 4 -->
+            <div class="recipe-card card-breakfast">
+                <span class="badge-breakfast">Breakfast</span>
+                <h3>4. 3-Ingredient Banana Oat Pancakes</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 10 mins | <strong>Servings:</strong> 1</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>1 ripe banana</li>
+                    <li>2 large eggs</li>
+                    <li>1/2 cup rolled oats</li>
+                    <li>Pinch of cinnamon (optional)</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Blend the banana, eggs, oats, and cinnamon together until smooth.</li>
+                    <li>Heat a lightly greased non-stick pan over medium heat and pour small circles of batter.</li>
+                    <li>Cook for 2 minutes until bubbles appear, flip, and cook for 1 more minute.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>365 kcal</td><td>18g</td><td>46g</td><td>12g</td></tr>
+                </table>
+            </div>
+
+            <!-- RECIPE 5 -->
+            <div class="recipe-card card-breakfast">
+                <span class="badge-breakfast">Breakfast</span>
+                <h3>5. Greek Yoghurt Berry Parfait</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 5 mins | <strong>Servings:</strong> 1</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>3/4 cup plain Greek yoghurt</li>
+                    <li>1/2 cup fresh strawberries and blueberries</li>
+                    <li>1/4 cup low-sugar granola</li>
+                    <li>1 tsp chia seeds</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Spoon half of the Greek yoghurt into a glass or bowl.</li>
+                    <li>Add a layer of berries and half of the granola.</li>
+                    <li>Repeat the layers with the remaining yoghurt, berries, granola, and sprinkle chia seeds on top.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>310 kcal</td><td>19g</td><td>39g</td><td>8g</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <!-- ==================== LUNCHES ==================== -->
+        <div class="recipe-section" data-category="lunch">
+            <h2 class="category-title cat-lunch">Lunches</h2>
+
+            <!-- RECIPE 6 -->
+            <div class="recipe-card card-lunch">
+                <span class="badge-lunch">Lunch</span>
+                <h3>6. Chicken &amp; Veggie Rice Bowl</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 20 mins | <strong>Servings:</strong> 1</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>120g chicken breast, diced</li>
+                    <li>3/4 cup cooked brown rice</li>
+                    <li>1/2 cup steamed broccoli florets</li>
+                    <li>1/4 cup grated carrot</li>
+                    <li>1 tbsp soy sauce &amp; 1 tsp sesame oil</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Heat sesame oil in a pan over medium-high heat and cook the diced chicken for 6–8 minutes until cooked through.</li>
+                    <li>Place the warm brown rice into a bowl and arrange the chicken, broccoli, and carrot on top.</li>
+                    <li>Drizzle with soy sauce before serving.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>485 kcal</td><td>38g</td><td>50g</td><td>12g</td></tr>
+                </table>
+            </div>
+
+            <!-- RECIPE 7 -->
+            <div class="recipe-card card-lunch">
+                <span class="badge-lunch">Lunch</span>
+                <h3>7. Crispy Halloumi &amp; Veggie Wrap</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 12 mins | <strong>Servings:</strong> 1</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>1 large wholemeal tortilla wrap</li>
+                    <li>60g halloumi cheese, sliced</li>
+                    <li>1/2 cup baby spinach leaves</li>
+                    <li>1/4 cup grated carrot and diced tomato</li>
+                    <li>1 tbsp hummus</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Cook the halloumi slices in a non-stick pan for 2 minutes on each side until golden.</li>
+                    <li>Spread the hummus down the middle of the tortilla wrap.</li>
+                    <li>Layer the spinach, carrot, tomato, and warm halloumi on top, then roll up tightly.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>445 kcal</td><td>20g</td><td>38g</td><td>23g</td></tr>
+                </table>
+            </div>
+
+            <!-- RECIPE 8 -->
+            <div class="recipe-card card-lunch">
+                <span class="badge-lunch">Lunch</span>
+                <h3>8. Quick Tuna &amp; Sweetcorn Pasta Salad</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 15 mins | <strong>Servings:</strong> 1</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>1 cup cooked penne or spiral pasta</li>
+                    <li>1 small tin (95g) tuna in springwater, drained</li>
+                    <li>1/3 cup canned sweetcorn</li>
+                    <li>1 tbsp light mayonnaise</li>
+                    <li>Pinch of black pepper</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Cook the pasta according to packet instructions, then drain and let cool slightly.</li>
+                    <li>Flake the drained tuna into a bowl with the sweetcorn and pasta.</li>
+                    <li>Stir through the mayonnaise and black pepper until evenly coated.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>410 kcal</td><td>27g</td><td>55g</td><td>8g</td></tr>
+                </table>
+            </div>
+
+            <!-- RECIPE 9 -->
+            <div class="recipe-card card-lunch">
+                <span class="badge-lunch">Lunch</span>
+                <h3>9. Loaded Black Bean &amp; Cheese Quesadilla</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 10 mins | <strong>Servings:</strong> 1</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>1 large wholemeal tortilla</li>
+                    <li>1/3 cup canned black beans, rinsed and drained</li>
+                    <li>1/3 cup grated tasty or mozzarella cheese</li>
+                    <li>2 tbsp salsa</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Lay the tortilla flat and sprinkle cheese, black beans, and salsa onto one half.</li>
+                    <li>Fold the empty half over to make a half-moon shape.</li>
+                    <li>Toast in a dry frypan (or sandwich press) for 2–3 minutes per side until crispy and melted, then slice into wedges.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>415 kcal</td><td>19g</td><td>48g</td><td>16g</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <!-- ==================== DINNERS ==================== -->
+        <div class="recipe-section" data-category="dinner">
+            <h2 class="category-title cat-dinner">Dinners</h2>
+
+            <!-- RECIPE 10 -->
+            <div class="recipe-card card-dinner">
+                <span class="badge-dinner">Dinner</span>
+                <h3>10. Teriyaki Salmon &amp; Edamame Bowl</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 15 mins | <strong>Servings:</strong> 1</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>1 salmon fillet (approx. 130g)</li>
+                    <li>1 tbsp teriyaki sauce</li>
+                    <li>3/4 cup cooked jasmine or brown rice</li>
+                    <li>1/2 cup shelled edamame beans</li>
+                    <li>1/4 cucumber, sliced</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Pan-fry or air-fry the salmon for 8–10 minutes, brushing teriyaki sauce on during the last 2 minutes.</li>
+                    <li>Place the warm rice into a bowl and arrange the edamame and cucumber on the side.</li>
+                    <li>Place the cooked salmon on top and spoon over any extra sauce.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>510 kcal</td><td>34g</td><td>49g</td><td>19g</td></tr>
+                </table>
+            </div>
+
+            <!-- RECIPE 11 -->
+            <div class="recipe-card card-dinner">
+                <span class="badge-dinner">Dinner</span>
+                <h3>11. One-Pan Chicken &amp; Veggie Fajitas</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 20 mins | <strong>Servings:</strong> 2</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>250g chicken breast, sliced into strips</li>
+                    <li>1 red capsicum and 1 green capsicum, sliced</li>
+                    <li>1/2 red onion, sliced</li>
+                    <li>1 tbsp fajita seasoning and 1 tsp olive oil</li>
+                    <li>4 small wholemeal tortillas</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Heat the olive oil in a large frypan over medium-high heat and cook the chicken strips for 5 minutes until browned.</li>
+                    <li>Add the sliced capsicums, onion, and fajita seasoning, then cook for another 5 minutes until the veggies soften.</li>
+                    <li>Warm the tortillas and fill them with the chicken and veggie mix.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>460 kcal</td><td>36g</td><td>44g</td><td>14g</td></tr>
+                </table>
+            </div>
+
+            <!-- RECIPE 12 -->
+            <div class="recipe-card card-dinner">
+                <span class="badge-dinner">Dinner</span>
+                <h3>12. Beef &amp; Veggie Spaghetti Bolognese</h3>
+                <p class="prep-time"><strong>Prep Time:</strong> 25 mins | <strong>Servings:</strong> 2</p>
+                <h4>Ingredients:</h4>
+                <ul>
+                    <li>200g lean beef mince</li>
+                    <li>1/2 cup grated carrot and finely diced zucchini</li>
+                    <li>1 cup canned crushed tomatoes</li>
+                    <li>1 tsp dried mixed herbs</li>
+                    <li>1.5 cups cooked wholemeal spaghetti</li>
+                </ul>
+                <h4>Method:</h4>
+                <ol>
+                    <li>Brown the lean beef mince in a pan over medium heat, breaking it up with a wooden spoon.</li>
+                    <li>Stir in the grated carrot, zucchini, crushed tomatoes, and herbs, then simmer for 10 minutes.</li>
+                    <li>Serve the bolognese sauce hot over the cooked spaghetti.</li>
+                </ol>
+                <h4>Nutrition Information (Per Serving):</h4>
+                <table>
+                    <tr><th>Calories</th><th>Protein</th><th>Carbohydrates</th><th>Fats</th></tr>
+                    <tr><td>520 kcal</td><td>33g</td><td>58g</td><td>15g</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <!-- CALORIE CALCULATOR -->
+        <div class="calculator-box">
+            <h3>Daily Meal &amp; Snack Calorie Calculator</h3>
+            <p>Enter the calories of your breakfast, lunch, dinner, and snacks to check your daily intake and get nutrition tips:</p>
+            <div class="calc-inputs">
+                <input type="number" id="breakfast" placeholder="Breakfast (kcal)" min="0">
+                <input type="number" id="lunch" placeholder="Lunch (kcal)" min="0">
+                <input type="number" id="dinner" placeholder="Dinner (kcal)" min="0">
+                <input type="number" id="snacks" placeholder="Snacks (kcal)" min="0">
+            </div>
+            <button onclick="calculateCalories()">Calculate &amp; Check Balance</button>
+            <div id="calc-result-box" class="calc-feedback" style="display: none;">
+                <p id="calc-result"></p>
+                <p id="calc-status"></p>
+                <div id="calc-tips"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p><span id="footer-site-name">Eat Healthy</span> | Created by <span id="student-name" contenteditable="true" oninput="saveStudentName()">[Click here to type your name]</span> | Year 10 Digital Technologies</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eat Healthy | Hydration &amp; Teen Wellness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1 id="site-title" contenteditable="true" oninput="syncSiteName()">Eat Healthy</h1>
+        <p>Simple, balanced meals for everyday energy</p>
+    </div>
+
+    <div class="nav">
+        <a href="index.html">Recipes</a>
+        <a href="nutrition.html">Understanding Calories</a>
+        <a href="planner.html">Weekly Meal Planner</a>
+        <a href="wellness.html">Hydration &amp; Teen Wellness</a>
+    </div>
+
+    <div class="container">
+        <h2>Daily Water &amp; Hydration Tracker</h2>
+        <p>Teenagers generally need around <strong>6 to 8 cups (1.5 – 2 litres)</strong> of water every day—and even more when playing sport or in hot weather. Click each cup as you drink it today:</p>
+
+        <div class="hydration-box">
+            <div class="cups-grid" id="cups-grid"></div>
+            <p id="water-status" class="water-status-text">0 of 8 cups logged today (0 mL) — Click a cup to start tracking!</p>
+            <button class="btn-secondary" onclick="resetWater()" style="margin-top: 10px;">Reset Water Tracker</button>
+        </div>
+
+        <h2>How to Read a Food Label</h2>
+        <p>When shopping at the supermarket or school canteen, check the <strong>Nutrition Information Panel</strong> on the back of packets:</p>
+        <div class="box-row">
+            <div class="info-box box-emerald">
+                <h3>1. Check the "Per 100g" Column</h3>
+                <p>Serving sizes vary between brands. Always use the <strong>Per 100g</strong> column to fairly compare two snacks or cereals.</p>
+            </div>
+            <div class="info-box box-amber">
+                <h3>2. Watch Added Sugars &amp; Sodium</h3>
+                <p>Aim for foods with <strong>less than 15g sugar per 100g</strong> (unless it's plain fruit or dairy) and lower sodium levels.</p>
+            </div>
+            <div class="info-box box-orange">
+                <h3>3. Kilojoules (kJ) vs. Calories</h3>
+                <p>In NZ and Australia, labels show energy in <strong>kilojoules (kJ)</strong>. Divide kJ by <strong>4.2</strong> to convert into calories (kcal).</p>
+            </div>
+        </div>
+
+        <h2>School, Focus &amp; Sport Fuel</h2>
+        <table>
+            <tr>
+                <th>Time of Day</th>
+                <th>Best Fuel Choice</th>
+                <th>Why It Works</th>
+            </tr>
+            <tr>
+                <td>Before School</td>
+                <td>Oats, wholegrain toast + eggs, or berry smoothie</td>
+                <td>Slow-release carbs + protein keep your brain focused until morning tea</td>
+            </tr>
+            <tr>
+                <td>Before Sport / PE</td>
+                <td>Banana, grainy crackers with hummus, or fruit yoghurt</td>
+                <td>Light, easy-to-digest energy 45–60 minutes before exercise</td>
+            </tr>
+            <tr>
+                <td>After Training</td>
+                <td>Chicken rice bowl, salmon bowl, or milk + peanut butter toast</td>
+                <td>Protein repairs working muscles and carbs refill energy stores</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="footer">
+        <p><span id="footer-site-name">Eat Healthy</span> | Created by <span id="student-name" contenteditable="true" oninput="saveStudentName()">[Click here to type your name]</span> | Year 10 Digital Technologies</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

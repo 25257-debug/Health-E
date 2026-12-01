@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eat Healthy | Weekly Meal Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1 id="site-title" contenteditable="true" oninput="syncSiteName()">Eat Healthy</h1>
+        <p>Simple, balanced meals for everyday energy</p>
+    </div>
+
+    <div class="nav">
+        <a href="index.html">Recipes</a>
+        <a href="nutrition.html">Understanding Calories</a>
+        <a href="planner.html">Weekly Meal Planner</a>
+        <a href="wellness.html">Hydration &amp; Teen Wellness</a>
+    </div>
+
+    <div class="container">
+        <h2>Weekly Meal Planner (Monday – Sunday)</h2>
+        <p>Build your weekly meal plan using recipes from our menu. Your daily calories and protein totals calculate automatically!</p>
+
+        <div class="planner-controls">
+            <button class="btn-primary" onclick="autoFillPlanner()">Auto-Fill Sample Week</button>
+            <button class="btn-secondary" onclick="clearPlanner()">Clear Plan</button>
+        </div>
+
+        <div class="table-wrap">
+            <table class="planner-table">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Breakfast</th>
+                        <th>Lunch</th>
+                        <th>Dinner</th>
+                        <th>Daily Total</th>
+                    </tr>
+                </thead>
+                <tbody id="planner-body"></tbody>
+            </table>
+        </div>
+
+        <div class="box-row" style="margin-top: 25px;">
+            <div class="info-box box-emerald">
+                <h3>Meal Prep Tip 1: Batch Cook Grains</h3>
+                <p>Cook a big pot of brown rice or wholemeal pasta on Sunday so lunches like the Chicken Rice Bowl or Tuna Pasta Salad take under 5 minutes.</p>
+            </div>
+            <div class="info-box box-orange">
+                <h3>Meal Prep Tip 2: Grab-and-Go Breakfasts</h3>
+                <p>Make 2–3 jars of Peanut Butter &amp; Banana Overnight Oats at once—they stay fresh in the fridge for up to 3 school mornings.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p><span id="footer-site-name">Eat Healthy</span> | Created by <span id="student-name" contenteditable="true" oninput="saveStudentName()">[Click here to type your name]</span> | Year 10 Digital Technologies</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
